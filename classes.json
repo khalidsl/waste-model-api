@@ -1,0 +1,19 @@
+{
+  "classes": [
+    "battery",
+    "cardboard",
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic",
+    "textile",
+    "trash"
+  ],
+  "img_size": [
+    64,
+    64
+  ],
+  "optimiseur": "SGD",
+  "test_accuracy": 0.7113
+}
