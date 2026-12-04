@@ -14,6 +14,6 @@
     64,
     64
   ],
-  "optimiseur": "SGD",
-  "test_accuracy": 0.7113
+  "optimiseur": "Adam (oversampling équilibré, export float16)",
+  "test_accuracy": 0.7208
 }
